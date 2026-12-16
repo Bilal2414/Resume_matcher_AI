@@ -77,3 +77,10 @@ python -m pytest -q
 | Applications | 1200 |
 
 All datasets are generated synthetically using a fixed random seed of 42.
+
+## Week 1 Progress
+
+- [x] Repository initialized
+- [x] Synthetic dataset generated
+- [x] Reproducibility tests added
+- [x] GitHub feature branch created
