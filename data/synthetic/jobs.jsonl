@@ -1,0 +1,60 @@
+{"job_id": "J001", "title": "Data Analyst", "required_skills": ["NLP", "NodeJS", "FastAPI"], "preferred_skills": ["Node.js", "Excel"], "created_at": "2026-06-19T00:00:00+00:00"}
+{"job_id": "J002", "title": "AI Engineer", "required_skills": ["PYTHON", "React", "python "], "preferred_skills": ["Excel", "NLP"], "created_at": "2026-10-11T00:00:00+00:00"}
+{"job_id": "J003", "title": "Backend Developer", "required_skills": ["React", "PYTHON", "FastAPI"], "preferred_skills": ["Machine Learning", "NLP"], "created_at": "2026-10-07T00:00:00+00:00"}
+{"job_id": "J004", "title": "Machine Learning Engineer", "required_skills": ["Python", "python ", "FastAPI"], "preferred_skills": ["SQL", "Node.js"], "created_at": "2026-07-12T00:00:00+00:00"}
+{"job_id": "J005", "title": "Python Developer", "required_skills": ["React", "Machine Learning", "NLP"], "preferred_skills": ["Excel", "Node.js"], "created_at": "2026-08-04T00:00:00+00:00"}
+{"job_id": "J006", "title": "AI Engineer", "required_skills": ["Machine Learning", "Excel", "FastAPI"], "preferred_skills": ["React", "PYTHON"], "created_at": "2026-08-17T00:00:00+00:00"}
+{"job_id": "J007", "title": "Data Analyst", "required_skills": ["Java", "FastAPI", "python "], "preferred_skills": ["NLP", "Machine Learning"], "created_at": "2026-10-27T00:00:00+00:00"}
+{"job_id": "J008", "title": "Python Developer", "required_skills": ["PYTHON", "NLP", "Java"], "preferred_skills": ["Node.js", "Python"], "created_at": "2026-06-21T00:00:00+00:00"}
+{"job_id": "J009", "title": "Data Analyst", "required_skills": ["Python", "Excel", "Java"], "preferred_skills": ["React", "SQL"], "created_at": "2026-09-15T00:00:00+00:00"}
+{"job_id": "J010", "title": "AI Engineer", "required_skills": ["Java", "Excel", "Python"], "preferred_skills": ["FastAPI", "React"], "created_at": "2026-08-17T00:00:00+00:00"}
+{"job_id": "J011", "title": "Python Developer", "required_skills": ["NodeJS", "Machine Learning", "Node.js"], "preferred_skills": ["React", "Excel"], "created_at": "2026-11-24T00:00:00+00:00"}
+{"job_id": "J012", "title": "Backend Developer", "required_skills": ["Python", "PYTHON", "NodeJS"], "preferred_skills": ["Java", "Excel"], "created_at": "2026-07-23T00:00:00+00:00"}
+{"job_id": "J013", "title": "AI Engineer", "required_skills": ["React", "Java", "PYTHON"], "preferred_skills": ["NodeJS", "NLP"], "created_at": "2026-08-28T00:00:00+00:00"}
+{"job_id": "J014", "title": "Frontend Developer", "required_skills": ["Node.js", "PYTHON", "React"], "preferred_skills": ["NLP", "python "], "created_at": "2026-08-01T00:00:00+00:00"}
+{"job_id": "J015", "title": "Machine Learning Engineer", "required_skills": ["NodeJS", "python ", "SQL"], "preferred_skills": ["Excel", "React"], "created_at": "2026-06-25T00:00:00+00:00"}
+{"job_id": "J016", "title": "Machine Learning Engineer", "required_skills": ["Python", "SQL", "Node.js"], "preferred_skills": ["Java", "React"], "created_at": "2026-08-23T00:00:00+00:00"}
+{"job_id": "J017", "title": "Data Analyst", "required_skills": ["Java", "React", "Machine Learning"], "preferred_skills": ["PYTHON", "Excel"], "created_at": "2026-09-28T00:00:00+00:00"}
+{"job_id": "J018", "title": "Backend Developer", "required_skills": ["NodeJS", "SQL", "NLP"], "preferred_skills": ["Python", "python "], "created_at": "2026-10-08T00:00:00+00:00"}
+{"job_id": "J019", "title": "Python Developer", "required_skills": ["NodeJS", "Machine Learning", "Excel"], "preferred_skills": ["Node.js", "Python"], "created_at": "2026-08-12T00:00:00+00:00"}
+{"job_id": "J020", "title": "Python Developer", "required_skills": ["NodeJS", "Java", "NLP"], "preferred_skills": ["SQL", "Python"], "created_at": "2026-09-19T00:00:00+00:00"}
+{"job_id": "J021", "title": "Python Developer", "required_skills": ["PYTHON", "SQL", "React"], "preferred_skills": ["Java", "FastAPI"], "created_at": "2026-09-11T00:00:00+00:00"}
+{"job_id": "J022", "title": "Data Analyst", "required_skills": ["Python", "Java", "FastAPI"], "preferred_skills": ["SQL", "Node.js"], "created_at": "2026-08-13T00:00:00+00:00"}
+{"job_id": "J023", "title": "Data Analyst", "required_skills": ["python ", "Node.js", "FastAPI"], "preferred_skills": ["Excel", "React"], "created_at": "2026-11-22T00:00:00+00:00"}
+{"job_id": "J024", "title": "Frontend Developer", "required_skills": ["Java", "python ", "PYTHON"], "preferred_skills": ["Machine Learning", "FastAPI"], "created_at": "2026-08-26T00:00:00+00:00"}
+{"job_id": "J025", "title": "Data Analyst", "required_skills": ["FastAPI", "React", "PYTHON"], "preferred_skills": ["SQL", "Java"], "created_at": "2026-06-11T00:00:00+00:00"}
+{"job_id": "J026", "title": "Data Analyst", "required_skills": ["Python", "NLP", "PYTHON"], "preferred_skills": ["NodeJS", "Java"], "created_at": "2026-09-25T00:00:00+00:00"}
+{"job_id": "J027", "title": "Data Analyst", "required_skills": ["PYTHON", "Java", "FastAPI"], "preferred_skills": ["Machine Learning", "Node.js"], "created_at": "2026-08-21T00:00:00+00:00"}
+{"job_id": "J028", "title": "Data Analyst", "required_skills": ["PYTHON", "Node.js", "Java"], "preferred_skills": ["React", "NodeJS"], "created_at": "2026-10-09T00:00:00+00:00"}
+{"job_id": "J029", "title": "Python Developer", "required_skills": ["FastAPI", "NodeJS", "Java"], "preferred_skills": ["SQL", "Excel"], "created_at": "2026-09-03T00:00:00+00:00"}
+{"job_id": "J030", "title": "AI Engineer", "required_skills": ["React", "Excel", "python "], "preferred_skills": ["FastAPI", "Node.js"], "created_at": "2026-11-24T00:00:00+00:00"}
+{"job_id": "J031", "title": "AI Engineer", "required_skills": ["Excel", "Python", "Java"], "preferred_skills": ["FastAPI", "React"], "created_at": "2026-10-27T00:00:00+00:00"}
+{"job_id": "J032", "title": "Data Analyst", "required_skills": ["Java", "Machine Learning", "Python"], "preferred_skills": ["Excel", "SQL"], "created_at": "2026-11-09T00:00:00+00:00"}
+{"job_id": "J033", "title": "Python Developer", "required_skills": ["NLP", "Java", "Node.js"], "preferred_skills": ["PYTHON", "Machine Learning"], "created_at": "2026-10-25T00:00:00+00:00"}
+{"job_id": "J034", "title": "Frontend Developer", "required_skills": ["NLP", "python ", "Machine Learning"], "preferred_skills": ["Python", "Java"], "created_at": "2026-09-16T00:00:00+00:00"}
+{"job_id": "J035", "title": "AI Engineer", "required_skills": ["PYTHON", "Node.js", "Machine Learning"], "preferred_skills": ["Java", "Excel"], "created_at": "2026-06-16T00:00:00+00:00"}
+{"job_id": "J036", "title": "AI Engineer", "required_skills": ["NLP", "PYTHON", "FastAPI"], "preferred_skills": ["SQL", "Node.js"], "created_at": "2026-10-01T00:00:00+00:00"}
+{"job_id": "J037", "title": "Data Analyst", "required_skills": ["FastAPI", "Node.js", "React"], "preferred_skills": ["PYTHON", "Excel"], "created_at": "2026-08-27T00:00:00+00:00"}
+{"job_id": "J038", "title": "Machine Learning Engineer", "required_skills": ["FastAPI", "React", "SQL"], "preferred_skills": ["Excel", "Machine Learning"], "created_at": "2026-08-11T00:00:00+00:00"}
+{"job_id": "J039", "title": "AI Engineer", "required_skills": ["FastAPI", "SQL", "Machine Learning"], "preferred_skills": ["Node.js", "NLP"], "created_at": "2026-07-24T00:00:00+00:00"}
+{"job_id": "J040", "title": "Data Analyst", "required_skills": ["NLP", "NodeJS", "React"], "preferred_skills": ["Java", "Node.js"], "created_at": "2026-08-10T00:00:00+00:00"}
+{"job_id": "J041", "title": "Backend Developer", "required_skills": ["SQL", "python ", "Java"], "preferred_skills": ["NLP", "FastAPI"], "created_at": "2026-08-28T00:00:00+00:00"}
+{"job_id": "J042", "title": "Frontend Developer", "required_skills": ["PYTHON", "SQL", "Python"], "preferred_skills": ["NodeJS", "Machine Learning"], "created_at": "2026-09-22T00:00:00+00:00"}
+{"job_id": "J043", "title": "Data Analyst", "required_skills": ["Excel", "SQL", "NodeJS"], "preferred_skills": ["Machine Learning", "NLP"], "created_at": "2026-08-09T00:00:00+00:00"}
+{"job_id": "J044", "title": "Machine Learning Engineer", "required_skills": ["FastAPI", "SQL", "PYTHON"], "preferred_skills": ["python ", "React"], "created_at": "2026-06-13T00:00:00+00:00"}
+{"job_id": "J045", "title": "Python Developer", "required_skills": ["Excel", "FastAPI", "Machine Learning"], "preferred_skills": ["SQL", "Python"], "created_at": "2026-09-14T00:00:00+00:00"}
+{"job_id": "J046", "title": "Data Analyst", "required_skills": ["React", "NodeJS", "python "], "preferred_skills": ["Machine Learning", "Python"], "created_at": "2026-07-11T00:00:00+00:00"}
+{"job_id": "J047", "title": "Frontend Developer", "required_skills": ["Node.js", "Excel", "NodeJS"], "preferred_skills": ["Java", "Machine Learning"], "created_at": "2026-08-22T00:00:00+00:00"}
+{"job_id": "J048", "title": "Data Analyst", "required_skills": ["SQL", "Excel", "Python"], "preferred_skills": ["PYTHON", "React"], "created_at": "2026-06-10T00:00:00+00:00"}
+{"job_id": "J049", "title": "Backend Developer", "required_skills": ["PYTHON", "Node.js", "NLP"], "preferred_skills": ["Python", "FastAPI"], "created_at": "2026-07-18T00:00:00+00:00"}
+{"job_id": "J050", "title": "Data Analyst", "required_skills": ["NLP", "SQL", "Python"], "preferred_skills": ["python ", "Node.js"], "created_at": "2026-11-02T00:00:00+00:00"}
+{"job_id": "J051", "title": "Machine Learning Engineer", "required_skills": ["python ", "React", "SQL"], "preferred_skills": ["Excel", "NLP"], "created_at": "2026-10-08T00:00:00+00:00"}
+{"job_id": "J052", "title": "Machine Learning Engineer", "required_skills": ["NodeJS", "SQL", "Machine Learning"], "preferred_skills": ["python ", "FastAPI"], "created_at": "2026-09-26T00:00:00+00:00"}
+{"job_id": "J053", "title": "Frontend Developer", "required_skills": ["Excel", "SQL", "PYTHON"], "preferred_skills": ["Python", "NodeJS"], "created_at": "2026-10-24T00:00:00+00:00"}
+{"job_id": "J054", "title": "Data Analyst", "required_skills": ["Excel", "Machine Learning", "PYTHON"], "preferred_skills": ["FastAPI", "NLP"], "created_at": "2026-08-23T00:00:00+00:00"}
+{"job_id": "J055", "title": "Backend Developer", "required_skills": ["python ", "Node.js", "NLP"], "preferred_skills": ["Machine Learning", "Excel"], "created_at": "2026-08-22T00:00:00+00:00"}
+{"job_id": "J056", "title": "Backend Developer", "required_skills": ["Machine Learning", "Python", "SQL"], "preferred_skills": ["Java", "Node.js"], "created_at": "2026-08-08T00:00:00+00:00"}
+{"job_id": "J057", "title": "AI Engineer", "required_skills": ["React", "SQL", "Java"], "preferred_skills": ["Python", "Node.js"], "created_at": "2026-09-01T00:00:00+00:00"}
+{"job_id": "J058", "title": "Frontend Developer", "required_skills": ["NLP", "Machine Learning", "Python"], "preferred_skills": ["PYTHON", "Java"], "created_at": "2026-07-11T00:00:00+00:00"}
+{"job_id": "J059", "title": "AI Engineer", "required_skills": ["Node.js", "Excel", "FastAPI"], "preferred_skills": ["SQL", "python "], "created_at": "2026-08-15T00:00:00+00:00"}
+{"job_id": "J060", "title": "Backend Developer", "required_skills": ["React", "Java", "Machine Learning"], "preferred_skills": ["SQL", "PYTHON"], "created_at": "2026-07-10T00:00:00+00:00"}
